@@ -1,0 +1,1 @@
+![alt](https://static.wixstatic.com/media/d59018_f4ee5b244b90431694c0cc919e93612b~mv2.png/v1/fill/w_751,h_751,al_c,usm_0.66_1.00_0.01/d59018_f4ee5b244b90431694c0cc919e93612b~mv2.png)Welcome to the embinotec-weatherstation wiki!
